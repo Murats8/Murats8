@@ -9,7 +9,7 @@ Combining 14 years of customer-facing retail and operations experience with my p
 #### Featured Projects
 
 **1. TriageLane — Enterprise IT Service Desk Portal**
-- **Live App:** [triagelane.vercel.app](https://vercel.app)
+- **Live App:** https://triagelane.vercel.app/
 - **Ticket Lifecycle & SLA:** End-to-end hardware, software, and network ticket management with priority levels, status workflows (*Open, In Progress, Resolved, Closed*), and `tr-TR` SLA timestamps.
 - **Access Security & Data Isolation (RBAC & SSPR):** Strict role-based isolation between Employees and IT Specialists, IT-approved Self-Service Password Reset (SSPR), HMAC-SHA256 session security, and one-click CSV reporting.
 
@@ -41,7 +41,7 @@ Combining 14 years of customer-facing retail and operations experience with my p
 #### Öne Çıkan Projeler
 
 **1. TriageLane — Kurumsal IT Service Desk Portalı**
-- **Canlı Uygulama:** [triagelane.vercel.app](https://vercel.app)
+- **Canlı Uygulama:** https://triagelane.vercel.app/
 - **Ticket Yaşam Döngüsü & SLA:** Donanım, yazılım ve ağ taleplerinin öncelik seviyelerine ve durumlarına (*Açık, İşlemde, Çözüldü, Kapalı*) göre zaman damgalı (`tr-TR`) yönetimi.
 - **Erişim Güvenliği & Veri İzolasyonu (RBAC & SSPR):** Çalışan ve IT Uzmanı rolleri arasında tam veri izolasyonu, IT onaylı şifre sıfırlama (SSPR), HMAC-SHA256 oturum güvenliği ve tek tıkla Excel uyumlu CSV raporlama.
 
