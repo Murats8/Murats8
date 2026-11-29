@@ -1,4 +1,4 @@
-### Hi, I'm Murat Sunay
+## Murat Sunay
 
 **IT Support & Service Desk Specialist | Help Desk, Windows & Networking | Web Solutions**
 
@@ -30,7 +30,7 @@ Combining 14 years of customer-facing retail and operations experience with my p
 
 ---
 
-### Merhaba, ben Murat Sunay
+## Murat Sunay
 
 **IT Support & Service Desk Uzmanı | Help Desk, Windows & Ağ Temelleri | Web Çözümleri**
 
