@@ -24,7 +24,7 @@ Combining 14 years of customer-facing retail and operations experience with my p
 
 #### Contact
 - **Portfolio:** [muratsunay.com.tr](https://muratsunay.com.tr)
-- **GitHub:** [://github.com](https://://github.com)
+- **GitHub:** [://github.com/murats8]
 - **Location:** Mersin, Türkiye
 - **Email:** muratsunay88@gmail.com
 
@@ -56,6 +56,6 @@ Combining 14 years of customer-facing retail and operations experience with my p
 
 #### İletişim
 - **Portfolyo:** [muratsunay.com.tr](https://muratsunay.com.tr)
-- **GitHub:** [://github.com](https://://github.com)
+- **GitHub:** [://github.com/murats8]
 - **Konum:** Mersin, Türkiye
 - **E-posta:** muratsunay88@gmail.com
